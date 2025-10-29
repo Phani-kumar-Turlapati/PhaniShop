@@ -30,13 +30,6 @@ Semantic UI – Prebuilt UI components
 
 FakeStore API – Dummy product data source
 
-⚙️ Setup and Installation
-
-Clone the repository
-
-git clone https://github.com/yourusername/phanishop.git
-cd phanishop
-
 
 Install dependencies
 
