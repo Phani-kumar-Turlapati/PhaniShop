@@ -15,35 +15,6 @@ This project demonstrates how to fetch products from an API, display product det
 ✅ Debugging made easy with Redux DevTools
 ✅ Clean, responsive UI with Semantic UI and custom CSS
 
-🧩 Folder Structure
-src/
-│
-├── containers/
-│   ├── Cart.js              → Shopping cart page
-│   ├── Checkout.js          → Checkout confirmation
-│   ├── Header.js            → Navigation bar with cart count
-│   ├── ProductComponent.js  → Displays individual product cards
-│   ├── ProductDetail.js     → Shows single product details
-│   └── ProductListing.js    → Fetches and lists all products
-│
-└── redux/
-    ├── actions/
-    │   ├── cartActions.js        → Actions for cart management
-    │   └── productActions.js     → Actions for product state
-    │
-    ├── constants/
-    │   └── action-types.js       → Centralized action type constants
-    │
-    ├── reducers/
-    │   ├── cartReducer.js        → Handles add/remove/update cart logic
-    │   ├── productReducer.js     → Handles products & selected product
-    │   └── index.js              → Combines all reducers
-    │
-    └── store.js                  → Creates Redux store & connects DevTools
-
-App.js        → Main app routing setup  
-App.css       → Styling  
-index.js      → Entry point (wraps app with Redux Provider)
 
 🛠️ Technologies Used
 
